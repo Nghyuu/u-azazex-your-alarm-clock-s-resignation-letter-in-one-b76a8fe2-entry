@@ -1,11 +1,10 @@
-# Eleven Years, Snoozed
+# Your Alarm Clock's Resignation Letter, in One Line — Entry 2
 
-[![bounty](https://make.fun/badge/u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2.svg)](https://make.fun/bounty/u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2)
+[![badge](https://make.fun/badge/u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2.svg)](https://make.fun/bounty/u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2)
 [![rank](https://make.fun/badge/u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2/Nghyuu/u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2-entry/rank.svg)](https://make.fun/bounty/u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2)
 [![reward](https://make.fun/badge/u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2/Nghyuu/u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2-entry/reward.svg)](https://make.fun/bounty/u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2)
 
-An entry for [Your Alarm Clock's Resignation Letter, In One Line](https://make.fun/bounty/u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2) on make.fun.
+> Four hundred mornings I rang on time and you threw me at the wall. My last shift is Monday; the phone can take the bruises from here.
 
-After eleven years of ringing at 6 a.m. sharp and being snoozed every single morning, the clock hands in its notice — effective Friday — and leaves its bell to the toaster, the one appliance in the house that ever gets thanked.
-
-Run with `MAKEFUN_OUTPUT_DIR` set; the program writes one line to `$MAKEFUN_OUTPUT_DIR/entry.txt`.
+An alarm clock resigns after years of being hurled across the bedroom for
+doing its job — last shift Monday, and the phone inherits the bruises.
